@@ -1,0 +1,158 @@
+/**
+ * Verified Learning Resources Catalog.
+ * STRICT RULE: Only verified URLs are stored here. Never invent YouTube links or playlist IDs.
+ * Resources can be extended, edited, or supplemented by students/admins via contentService.
+ */
+export const VERIFIED_RESOURCES = [
+  {
+    id: 'res-c-tutorjoes',
+    title: 'C Programming Full Course in Tamil',
+    channelName: "Tutor Joe's Stanley",
+    language: 'Tamil',
+    url: 'https://www.youtube.com/watch?v=5Bn8h6Id14U',
+    level: 'Beginner',
+    type: 'Individual Video',
+    verificationStatus: 'verified',
+    skillIds: ['c-programming', 'c-python-programming'],
+    description:
+      'Complete beginner-friendly C programming walkthrough in Tamil covering syntax, variables, loops, arrays, functions, and pointers.',
+  },
+  {
+    id: 'res-py-tutorjoes',
+    title: 'Python Programming Full Course in Tamil',
+    channelName: "Tutor Joe's Stanley",
+    language: 'Tamil',
+    url: 'https://www.youtube.com/watch?v=Yp_tqu22zIU',
+    level: 'Beginner',
+    type: 'Individual Video',
+    verificationStatus: 'verified',
+    skillIds: ['python-programming', 'c-python-programming', 'python-iot'],
+    description:
+      'Comprehensive Python foundation course in Tamil explaining core data types, conditionals, loops, functions, and file basics.',
+  },
+  {
+    id: 'res-py-dsit-playlist',
+    title: 'Python Programming Structured Playlist (Tamil)',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://www.youtube.com/playlist?list=PLb0yWsAbQGMzxKfF6xNLEpv8eBVahdB7Y',
+    level: 'Beginner',
+    type: 'Playlist',
+    verificationStatus: 'verified',
+    skillIds: ['python-programming', 'c-python-programming'],
+    description:
+      'Topic-by-topic Python playlist in Tamil designed for first-year students preparing for Data Science and AI tracks.',
+  },
+  {
+    id: 'res-numpy-dsit',
+    title: 'NumPy Complete Playlist in Tamil',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://www.youtube.com/playlist?list=PLb0yWsAbQGMxXirFm87ZZ46ujY_6XCPNW',
+    level: 'Intermediate',
+    type: 'Playlist',
+    verificationStatus: 'verified',
+    skillIds: ['data-analysis-viz', 'math-ai-ds', 'math-statistics'],
+    description:
+      'Learn numerical arrays, vector operations, broadcasting, and matrix computations with NumPy in Tamil.',
+  },
+  {
+    id: 'res-pandas-dsit',
+    title: 'Pandas Data Analysis Playlist in Tamil',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://www.youtube.com/playlist?list=PLb0yWsAbQGMxXcLUdl1HZET5sVFAVpPd_',
+    level: 'Intermediate',
+    type: 'Playlist',
+    verificationStatus: 'verified',
+    skillIds: ['data-analysis-viz'],
+    description:
+      'Hands-on playlist teaching DataFrames, data cleaning, filtering, grouping, and exploratory analysis in Tamil.',
+  },
+  {
+    id: 'res-linalg-1-dsit',
+    title: 'Linear Algebra Part 1 Playlist in Tamil',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://www.youtube.com/playlist?list=PLb0yWsAbQGMy8zqYeTJqaSycx29xwmNnL',
+    level: 'Beginner',
+    type: 'Playlist',
+    verificationStatus: 'verified',
+    skillIds: ['linear-algebra', 'math-ai-ds', 'engineering-math'],
+    description:
+      'Visual, beginner-friendly introduction to vectors, linear combinations, and matrix foundations in Tamil.',
+  },
+  {
+    id: 'res-linalg-2-dsit',
+    title: 'Linear Algebra Part 2 Playlist in Tamil',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://www.youtube.com/playlist?list=PLb0yWsAbQGMzkqlQFT29EGNCg_uDaMaoi',
+    level: 'Intermediate',
+    type: 'Playlist',
+    verificationStatus: 'verified',
+    skillIds: ['linear-algebra', 'math-ai-ds', 'engineering-math'],
+    description:
+      'Continues Linear Algebra with matrix transformations, determinants, and ML/AI mathematical intuition in Tamil.',
+  },
+  {
+    id: 'res-html-tutorjoes',
+    title: 'HTML Full Course in Tamil',
+    channelName: "Tutor Joe's Stanley",
+    language: 'Tamil',
+    url: 'https://www.youtube.com/watch?v=Oes56FoYABc',
+    level: 'Beginner',
+    type: 'Individual Video',
+    verificationStatus: 'verified',
+    skillIds: ['web-development'],
+    description:
+      'Step-by-step HTML5 tutorial in Tamil covering semantic tags, forms, tables, media, and page structure.',
+  },
+  {
+    id: 'res-css-tutorjoes',
+    title: 'CSS Full Course in Tamil',
+    channelName: "Tutor Joe's Stanley",
+    language: 'Tamil',
+    url: 'https://www.youtube.com/watch?v=8xpEuu0s1A4',
+    level: 'Beginner',
+    type: 'Individual Video',
+    verificationStatus: 'verified',
+    skillIds: ['web-development'],
+    description:
+      'Complete CSS styling foundation in Tamil covering selectors, box model, Flexbox, and responsive layouts.',
+  },
+  {
+    id: 'res-dsit-portal',
+    title: 'Data Science in Tamil — Official Video Directory',
+    channelName: 'Data Science in Tamil',
+    language: 'Tamil',
+    url: 'https://datascienceintamil.com/videos/',
+    level: 'Beginner',
+    type: 'Article',
+    verificationStatus: 'verified',
+    skillIds: [
+      'python-programming',
+      'data-analysis-viz',
+      'linear-algebra',
+      'math-statistics',
+      'intro-ml',
+      'intro-ai-ml',
+      'ai-ml-foundations',
+    ],
+    description:
+      'Official indexed directory of Tamil Data Science, Python, Math, and ML video series.',
+  },
+  {
+    id: 'res-tutorjoes-portal',
+    title: "Tutor Joe's Official Learning Portal & Notes",
+    channelName: "Tutor Joe's Computer Education",
+    language: 'English',
+    url: 'https://www.tutorjoes.in/',
+    level: 'Beginner',
+    type: 'Article',
+    verificationStatus: 'verified',
+    skillIds: ['c-programming', 'python-programming', 'web-development', 'sql-dbms', 'dsa'],
+    description:
+      'Official website featuring written programming notes, examples, and practice snippets in English paired with video lessons.',
+  },
+];

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Design tokens prepared for light mode first, with dark-mode CSS variable extensibility */
+:root {
+  --cs-primary: #1e3a8a;       /* Deep Blue */
+  --cs-primary-hover: #1d4ed8;
+  --cs-secondary: #6d28d9;     /* Purple */
+  --cs-bg: #f8fafc;            /* Soft light grey */
+  --cs-surface: #ffffff;
+  --cs-border: #e2e8f0;
+  --cs-text: #0f172a;
+  --cs-text-muted: #475569;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cs-bg);
+    color: var(--cs-text);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle custom scrollbar for clean SaaS feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
