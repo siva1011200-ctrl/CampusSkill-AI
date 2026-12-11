@@ -164,7 +164,7 @@ export function AssistantPage() {
               );
             }
 
-            const reply = item.reply;
+            const reply = item.reply || {};
             return (
               <div key={item.id} className="flex justify-start">
                 <div className="max-w-3xl w-full bg-white border border-slate-200 rounded-2xl rounded-bl-xs p-5 space-y-4 shadow-xs">

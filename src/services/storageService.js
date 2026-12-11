@@ -21,6 +21,10 @@ function sanitizeArray(val) {
   return Array.isArray(val) ? val : [];
 }
 
+function sanitizeItemArray(val) {
+  return Array.isArray(val) ? val.filter((item) => item && typeof item === 'object') : [];
+}
+
 function sanitizeObject(val) {
   return val && typeof val === 'object' && !Array.isArray(val) ? val : {};
 }
@@ -32,13 +36,15 @@ export function loadAppState() {
     const parsed = JSON.parse(raw);
     return {
       profile: parsed.profile && typeof parsed.profile === 'object' ? parsed.profile : null,
-      completedTopicIds: sanitizeArray(parsed.completedTopicIds),
+      completedTopicIds: sanitizeArray(parsed.completedTopicIds).filter((id) => typeof id === 'string'),
       topicNotes: sanitizeObject(parsed.topicNotes),
-      learningActivities: sanitizeArray(parsed.learningActivities),
-      quizAttempts: sanitizeArray(parsed.quizAttempts),
-      customResources: sanitizeArray(parsed.customResources),
-      removedDefaultResourceIds: sanitizeArray(parsed.removedDefaultResourceIds),
-      aiHistory: sanitizeArray(parsed.aiHistory),
+      learningActivities: sanitizeItemArray(parsed.learningActivities),
+      quizAttempts: sanitizeItemArray(parsed.quizAttempts),
+      customResources: sanitizeItemArray(parsed.customResources),
+      removedDefaultResourceIds: sanitizeArray(parsed.removedDefaultResourceIds).filter(
+        (id) => typeof id === 'string'
+      ),
+      aiHistory: sanitizeItemArray(parsed.aiHistory),
     };
   } catch (err) {
     console.warn('CampusSkill AI: Failed to read localStorage state, falling back to defaults.', err);
