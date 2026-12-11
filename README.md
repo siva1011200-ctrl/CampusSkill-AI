@@ -26,3 +26,8 @@ npm run build
 ```
 
 See [SUPABASE_AND_DEPLOYMENT.md](./SUPABASE_AND_DEPLOYMENT.md) for Vercel deployment and Phase 2 Supabase + Gemini backend setup.
+
+## Deployment
+
+- Production: https://campusskill-ai.vercel.app (Vercel, auto-deploys from `main`)
+- GitHub: https://github.com/siva1011200-ctrl/CampusSkill-AI
